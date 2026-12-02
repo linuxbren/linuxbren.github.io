@@ -2,8 +2,9 @@
 
 Personal site: retro-styled tools for Omarchy ([console-places](https://github.com/linuxbren/console-places),
 [flyover](https://github.com/linuxbren/flyover), [flyover-pill](https://github.com/linuxbren/flyover-pill)),
-and [Caravan](https://github.com/linuxbren/caravan) (run AI models on your
-own Macs, together). Static
+[Caravan](https://github.com/linuxbren/caravan) (run AI models on your
+own Macs, together), and [Jacks or Better Trainer](https://linuxbren.github.io/jacks-trainer/)
+(authentic 9/6 Jacks or Better video poker with a built-in strategy trainer). Static
 HTML (`index.html` + `caravan.html`), plain HTML/CSS
 plus a few lines of JS for the copy buttons, no build step. Served by GitHub
 Pages from `master`. The Caravan page uses the app's Campfire theme (SVG night
@@ -21,7 +22,7 @@ covers websites only; other code waits for his OK before pushing.)
 
 ## Layout ("A + C combo", Hackerman theme)
 
-- **Nav:** `linuxbren ✈` wordmark; tools · caravan · github ↗.
+- **Nav:** `linuxbren ✈` wordmark; tools · caravan · jacks · github ↗.
 - **Hero:** two condensed category cards in a row (Retro Omarchy, Local AI)
   on desktop, stacking on smaller screens.
 - **Toolbox (`#tools`):** a three-column grid (`auto-fit, minmax(300px, 1fr)`;
@@ -37,6 +38,10 @@ covers websites only; other code waits for his OK before pushing.)
 - **Caravan (`#ai`):** its own spotlight section (not in the Omarchy
   toolbox), linking to `caravan.html`. Wide card with a 16:9 Campfire still
   and an amber accent, so it sits apart from the green toolbox cards.
+- **Games (`#games`):** one toolbox-style card for
+  [Jacks or Better Trainer](https://linuxbren.github.io/jacks-trainer/).
+  The grid uses `auto-fill` so a single card stays the same width as a
+  toolbox card. No screenshot; the game lives on its own site.
 - **In the hangar (`#hangar`):** dashed "soon" cards for upcoming projects.
 - **About (`#about`)** strip with interest chips, then the footer.
 
